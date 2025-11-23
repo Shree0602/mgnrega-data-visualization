@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MGNREGA Data (Tamil Nadu)</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+  <!-- Google Translator Widget (Top Right) -->
+  <div id="translator" style="text-align:left; margin:10px;"></div>
+
+  <div class="container">
+    <h1>MGNREGA Data (Tamil Nadu)</h1>
+    <p>Select your district to see MGNREGA data in an easy way 👇</p>
+
+    <label for="districtSelect">Districts :</label>
+    <select id="districtSelect" title="Select your district">
+        <option value="">-- Select District --</option>
+    </select>
+
+    <div id="result" class="data-box">📊 Data will appear here once you select a district</div>
+
+    <footer>
+      
+      <p class="disclaimer" style="font-size: 13px; text-align: center; margin-top: 10px; color: gray;">
+          ⚠️ Disclaimer: The data displayed here is sourced from 
+          <a href="https://data.gov.in/" target="_blank" style="color: #007bff; text-decoration: none;">
+          data.gov.in
+          </a>(Government of India Open Data Portal) and used only for educational and visualization purposes.
+      </p>
+
+      Created by Nithya Shree R <br> 
+      <small>Bharat Fellowship Project</small>
+    </footer>
+
+    </div>
+
+  <!-- PapaParse for CSV reading -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+
+  <!-- Main Script -->
+    <script src="script.js"></script>
+
+  <!-- Google Translate Script -->
+
+    <script type="text/javascript">
+      function googleTranslateElementInit(){
+        new google.translate.TranslateElement({pagelanguage:'en'},'translator');
+    }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>>
+
+
+</body>
+</html>
